@@ -25,7 +25,7 @@ O módulo foi desenvolvido pensando na praticidade e garantindo o seu funcioname
 - Descontos múltiplos;
 
 ### Layout de exibição
-*"O layout dos preços é facilmente editado via painel."*
+*"O layout dos preços pode ser editado via painel."*
 - Na página de categoria;
 - Nos resultados de busca;
 - Na página do produto;
