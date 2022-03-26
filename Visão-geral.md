@@ -2,6 +2,12 @@ Por padrão o Magento 2 não atende a necessidade dos lojistas em exibir as opç
 
 O módulo foi desenvolvido pensando na praticidade e garantindo o seu funcionamento da maneira mais simples possível, sem esquecer dos padrões e melhores práticas de desenvolvimento na plataforma Magento 2.
 
+## Instalação
+> - `composer require backendorf/module-installment`
+> - `bin/magento setup:upgrade && bin/magento setup:di:compile`
+> - Navegue até "Lojas->Configuração->Backendorf->Installment" e configure as opções.
+> - Limpe o cache.
+
 ## Funcionalidades do módulo:
 
 ### Parcelamento
