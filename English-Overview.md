@@ -23,7 +23,3 @@
 > - Show the lowest parcel in the cart;
 > - Multiple discounts;
 > - Configure price templates for the main catalog pages;
-
-## Donation
-
-[Click here to make a donation](https://www.paypal.com/donate?business=RDQ4VDNPKJKB8&no_recurring=0&currency_code=BRL)
